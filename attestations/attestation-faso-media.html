@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attestation de stage — Faso Media — Aïcha Traoré</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #ede8dc;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(255,107,107,0.06), transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(240,147,43,0.06), transparent 50%);
+      min-height: 100vh;
+      padding: 30px 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #333;
+      display: grid;
+      place-items: center;
+    }
+    .certificate {
+      background: #fdfbf5;
+      padding: 60px 70px;
+      max-width: 840px;
+      width: 100%;
+      position: relative;
+      box-shadow: 0 30px 80px -20px rgba(26, 31, 78, 0.25);
+      border: 1px solid #d9d2c4;
+    }
+    .cert-letterhead {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      padding-bottom: 24px;
+      margin-bottom: 34px;
+      border-bottom: 3px solid #ff6b6b;
+    }
+    .letterhead-logo {
+      width: 78px; height: 78px;
+      background: linear-gradient(135deg, #ff6b6b, #f0932b);
+      color: #fff;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-weight: 800;
+      font-size: 1.6rem;
+      letter-spacing: 0.05em;
+      box-shadow: 0 6px 20px -6px rgba(255,107,107,0.5);
+    }
+    .letterhead-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .letterhead-info strong {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.5rem;
+      color: #1a1f4e;
+      letter-spacing: 0.02em;
+    }
+    .letterhead-info span {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.85rem;
+      color: #6b6f8a;
+    }
+    .letter-date {
+      text-align: right;
+      font-style: italic;
+      color: #6b6f8a;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+    .letter-title {
+      font-family: Georgia, serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1a1f4e;
+      text-align: center;
+      margin: 24px 0 34px;
+      text-decoration: underline;
+      text-underline-offset: 8px;
+      text-decoration-thickness: 2px;
+    }
+    .letter-body p {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.85;
+      margin-bottom: 14px;
+    }
+    .letter-body p strong { color: #1a1f4e; }
+    .letter-name {
+      font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive;
+      font-size: 2.4rem;
+      color: #1a1f4e;
+      text-align: center;
+      margin: 24px 0 !important;
+      font-weight: 400;
+    }
+    .letter-list {
+      margin: 14px 0 22px 24px;
+      color: #333;
+      font-size: 0.95rem;
+      line-height: 1.85;
+    }
+    .letter-list li { margin-bottom: 8px; }
+    .letter-list li strong { color: #1a1f4e; }
+    .letter-footer {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: end;
+      margin-top: 50px;
+    }
+    .cert-sign {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cert-sign-scribble {
+      width: 110px;
+      height: 36px;
+      background-image:
+        linear-gradient(45deg, transparent 40%, #1a1f4e 40%, #1a1f4e 45%, transparent 45%),
+        linear-gradient(-45deg, transparent 40%, #1a1f4e 40%, #1a1f4e 45%, transparent 45%),
+        linear-gradient(0deg, transparent 45%, #1a1f4e 45%, #1a1f4e 50%, transparent 50%);
+      background-size: 36px 18px, 36px 18px, 70px 22px;
+      background-repeat: no-repeat;
+      background-position: 0 6px, 24px 6px, 18px 12px;
+      opacity: 0.75;
+      transform: rotate(-3deg);
+      margin-bottom: 2px;
+    }
+    .cert-sign-line {
+      display: block;
+      width: 200px;
+      border-top: 1px solid #333;
+    }
+    .cert-sign-name {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-weight: 700;
+      color: #1a1f4e;
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+    .cert-sign-role {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      color: #6b6f8a;
+      font-style: italic;
+    }
+    .letter-stamp {
+      width: 140px;
+      height: 140px;
+      border: 3px solid #ff6b6b;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: #ff6b6b;
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-align: center;
+      transform: rotate(-12deg);
+      opacity: 0.85;
+      justify-self: end;
+    }
+    .letter-stamp .stamp-line {
+      font-size: 0.72rem;
+      opacity: 0.8;
+      font-weight: 500;
+    }
+    .letter-stamp .stamp-year {
+      font-size: 1rem;
+      margin-top: 4px;
+    }
+    @media (max-width: 700px) {
+      body { padding: 15px 8px; }
+      .certificate { padding: 30px 24px; }
+      .cert-letterhead { flex-direction: column; gap: 14px; text-align: center; }
+      .letterhead-info { align-items: center; }
+      .letter-title { font-size: 1.4rem; }
+      .letter-name { font-size: 2rem; }
+      .letter-footer { grid-template-columns: 1fr; gap: 30px; }
+      .letter-stamp { justify-self: center; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .certificate { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="certificate">
+    <div class="cert-letterhead">
+      <div class="letterhead-logo">FM</div>
+      <div class="letterhead-info">
+        <strong>FASO MEDIA</strong>
+        <span>Agence de communication digitale</span>
+        <span>Hamdallaye ACI 2000, Bamako · +223 20 22 45 67 · contact@fasomedia.ml</span>
+      </div>
+    </div>
+
+    <p class="letter-date">Bamako, le 4 avril 2025</p>
+
+    <h1 class="letter-title">Attestation de stage</h1>
+
+    <div class="letter-body">
+      <p>
+        Je soussignée, <strong>Mariam KEÏTA</strong>, Directrice de la communication à <strong>Faso Media</strong>, atteste que
+      </p>
+
+      <div class="letter-name">Mademoiselle Aïcha TRAORÉ</div>
+
+      <p>
+        née à Bamako, a effectué au sein de notre agence un stage en qualité d'<strong>Assistante en communication</strong>, pour la période allant du <strong>13 janvier au 31 mars 2025</strong>, soit une durée de trois mois.
+      </p>
+
+      <p>Durant cette période, Aïcha s'est vu confier les missions suivantes :</p>
+      <ul class="letter-list">
+        <li>Rédaction et publication de contenus pour <strong>trois clients</strong> (agroalimentaire, éducation, ONG).</li>
+        <li>Participation à la conception d'une <strong>campagne de sensibilisation</strong> ayant touché plus de 25 000 personnes.</li>
+        <li>Suivi hebdomadaire des indicateurs Facebook et Instagram et production de rapports clients.</li>
+        <li>Appui à l'organisation de <strong>deux événements de lancement de produits</strong>.</li>
+      </ul>
+
+      <p>
+        Nous avons pu apprécier son <strong>sérieux, sa créativité</strong> et son <strong>sens du travail en équipe</strong>. Elle a démontré une bonne maîtrise des outils du métier et une réelle aptitude à comprendre les besoins clients.
+      </p>
+
+      <p>
+        La présente attestation lui est délivrée pour servir et valoir ce que de droit.
+      </p>
+    </div>
+
+    <div class="letter-footer">
+      <div class="cert-sign">
+        <div class="cert-sign-scribble"></div>
+        <span class="cert-sign-line"></span>
+        <span class="cert-sign-name">Mariam KEÏTA</span>
+        <span class="cert-sign-role">Directrice de la communication — Faso Media</span>
+      </div>
+      <div class="letter-stamp">
+        <span>FASO</span>
+        <span>MEDIA</span>
+        <span class="stamp-line">· BAMAKO ·</span>
+        <span class="stamp-year">2025</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aïcha Traoré — Chargée de communication digitale</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Applique le thème avant le rendu pour éviter le flash
+    (function() {
+      try {
+        var saved = localStorage.getItem('theme');
+        var systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (systemDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">Aïcha Traoré</a>
+      <nav>
+        <a href="#projets">Projets</a>
+        <a href="#diplomes">Diplômes</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Basculer le mode sombre">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero wrap">
+      <img src="assets/photo.png" alt="Portrait d'Aïcha Traoré" class="avatar" />
+      <h1>Aïcha Traoré</h1>
+      <p class="role">Chargée de communication digitale — Bamako</p>
+      <p class="intro">
+        Je crée du contenu et des campagnes pour les réseaux sociaux :
+        Facebook, Instagram, TikTok. Diplômée en marketing et communication, disponible pour un poste ou une mission.
+      </p>
+      <div class="actions">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="projets" class="section wrap">
+      <h2>Projets</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Campagne « Pour Notre Mali » — sensibilisation environnementale</h3>
+          <span class="tag">Faso Media · 2025</span>
+        </div>
+        <p>
+          Campagne multi-plateforme (Facebook, Instagram, TikTok) sur 3 semaines pour une ONG environnementale.
+          Conception éditoriale, production des visuels et pilotage des publicités.
+          Plus de 25 000 personnes touchées, taux d'engagement de 6,8 %.
+        </p>
+        <div class="project-meta">
+          <span>Meta Business Suite · Canva · CapCut</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Croissance d'une communauté étudiante — de 200 à 1 800 abonnés</h3>
+          <span class="tag">AEM-USSGB · 2023 – 2025</span>
+        </div>
+        <p>
+          Responsable communication numérique d'une association étudiante sur 18 mois.
+          Mise en place d'un calendrier éditorial hebdomadaire, coordination de 4 événements
+          en ligne (500+ participants) et encadrement de 3 étudiants.
+        </p>
+        <div class="project-meta">
+          <span>Facebook · Notion · Éditorial</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Lancement produit agroalimentaire — série de 6 publications</h3>
+          <span class="tag">Faso Media · 2025</span>
+        </div>
+        <p>
+          Série éditoriale sur 2 semaines pour le lancement d'une gamme de miel malien :
+          direction artistique, rédaction, animation. +180 % de portée organique,
+          520 nouveaux abonnés, 72 commandes le jour du lancement.
+        </p>
+        <div class="project-meta">
+          <span>Canva Pro · Instagram · Storytelling</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Charte graphique — Association AEM-USSGB</h3>
+          <span class="tag">2024</span>
+        </div>
+        <p>
+          Conception d'une charte graphique simple et cohérente pour une association étudiante :
+          palette, typographie, gabarits Canva pour publications récurrentes.
+          Adoptée officiellement depuis 2024 et toujours utilisée.
+        </p>
+        <div class="project-meta">
+          <span>Canva · Design system</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="diplomes" class="section wrap">
+      <h2>Diplômes & Attestations</h2>
+      <p class="intro">
+        Cliquez sur un document pour le consulter.
+      </p>
+
+      <ul class="docs-list">
+        <li>
+          <div class="doc-text">
+            <h3>Licence en Marketing &amp; Communication</h3>
+            <span class="doc-meta">USSGB — Bamako · 2025 · Mention Bien</span>
+          </div>
+          <a href="attestations/licence-marketing.html" target="_blank" rel="noopener" class="btn">Voir</a>
+        </li>
+        <li>
+          <div class="doc-text">
+            <h3>Baccalauréat série SES</h3>
+            <span class="doc-meta">Lycée Ba Aminata Diallo · 2022</span>
+          </div>
+          <a href="attestations/baccalaureat-ses.html" target="_blank" rel="noopener" class="btn">Voir</a>
+        </li>
+        <li>
+          <div class="doc-text">
+            <h3>Fondamentaux du marketing digital</h3>
+            <span class="doc-meta">Google Digital Garage · 2024 · Certification validée</span>
+          </div>
+          <a href="attestations/google-digital-garage.html" target="_blank" rel="noopener" class="btn">Voir</a>
+        </li>
+        <li>
+          <div class="doc-text">
+            <h3>Attestation de stage — Assistante en communication</h3>
+            <span class="doc-meta">Faso Media · 2025 · 3 mois</span>
+          </div>
+          <a href="attestations/attestation-faso-media.html" target="_blank" rel="noopener" class="btn">Voir</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section wrap">
+      <h2>Contact</h2>
+      <p class="intro">
+        Je réponds sous 24 h.
+      </p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:aicha.traore@email.com">aicha.traore@email.com</a></li>
+        <li><span>Téléphone / WhatsApp</span><a href="tel:+22376123456">+223 76 12 34 56</a></li>
+        <li><span>LinkedIn</span><a href="#">linkedin.com/in/aicha-traore</a></li>
+        <li><span>Instagram</span><a href="#">@aicha.traore.digital</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2025 Aïcha Traoré — Bamako, Mali</span>
+      <span>Portfolio par <a href="mailto:aideemploie@outlook.fr">Assistance Emploi</a> · +223 93 82 34 08</span>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle mode nuit / jour
+    (function() {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function() {
+        var current = document.documentElement.getAttribute('data-theme') || 'light';
+        var next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>

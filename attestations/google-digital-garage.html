@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificat Google Digital Garage — Aïcha Traoré</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f8f9fc;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(66,133,244,0.06), transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(52,168,83,0.06), transparent 50%);
+      min-height: 100vh;
+      padding: 30px 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #2a2a2a;
+      display: grid;
+      place-items: center;
+    }
+    .cert-wrapper {
+      max-width: 840px;
+      width: 100%;
+      padding: 6px;
+      background: linear-gradient(135deg, #4285f4 0%, #ea4335 33%, #fbbc05 66%, #34a853 100%);
+      border-radius: 4px;
+      box-shadow: 0 30px 80px -20px rgba(66, 133, 244, 0.35);
+    }
+    .certificate {
+      background: #fff;
+      padding: 60px 70px;
+      position: relative;
+    }
+    .cert-header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 2px solid #e8eaed;
+      margin-bottom: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+    }
+    .google-logo {
+      font-family: -apple-system, "Segoe UI", "Product Sans", sans-serif;
+      font-size: 2.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+    .google-logo span { display: inline-block; }
+    .cert-institution { text-align: left; display: flex; flex-direction: column; gap: 4px; }
+    .cert-institution strong {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 1rem;
+      color: #202124;
+      letter-spacing: 0.05em;
+    }
+    .cert-institution span {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: #5f6368;
+      font-style: italic;
+    }
+    .cert-body { text-align: center; padding: 24px 0; }
+    .cert-eyebrow {
+      display: block;
+      color: #5f6368;
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 12px;
+    }
+    .cert-title {
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #202124;
+      margin: 8px 0 24px;
+      line-height: 1.2;
+    }
+    .cert-intro {
+      font-size: 1rem;
+      color: #4a4a4a;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .cert-name {
+      font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive;
+      font-size: 3rem;
+      color: #4285f4;
+      margin: 20px 0 26px;
+      font-weight: 400;
+    }
+    .cert-body-text {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.8;
+      max-width: 620px;
+      margin: 0 auto 20px;
+    }
+    .cert-body-text strong { color: #202124; }
+    .cert-body-text em { color: #4285f4; font-style: italic; font-weight: 600; }
+
+    .google-badges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 32px 0;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .google-badge {
+      background: #f8f9fa;
+      padding: 20px 16px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      border: 1px solid #e8eaed;
+    }
+    .gb-num {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #4285f4;
+    }
+    .gb-lbl {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.75rem;
+      color: #5f6368;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .cert-footer {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 40px;
+      align-items: center;
+      margin-top: 30px;
+      padding-top: 28px;
+      border-top: 1px solid #e8eaed;
+    }
+    .cert-sign {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .cert-sign-scribble {
+      width: 110px;
+      height: 34px;
+      background-image:
+        linear-gradient(45deg, transparent 40%, #4285f4 40%, #4285f4 45%, transparent 45%),
+        linear-gradient(-45deg, transparent 40%, #4285f4 40%, #4285f4 45%, transparent 45%),
+        linear-gradient(0deg, transparent 45%, #4285f4 45%, #4285f4 50%, transparent 50%);
+      background-size: 34px 17px, 34px 17px, 66px 22px;
+      background-repeat: no-repeat;
+      background-position: 0 6px, 22px 6px, 17px 11px;
+      opacity: 0.75;
+      transform: rotate(-3deg);
+    }
+    .cert-sign-line {
+      display: block;
+      width: 180px;
+      border-top: 1px solid #333;
+      margin-top: 4px;
+    }
+    .cert-sign-name {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-weight: 700;
+      color: #202124;
+      font-size: 0.9rem;
+      margin-top: 6px;
+    }
+    .cert-sign-role {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      color: #5f6368;
+      font-style: italic;
+    }
+    .cert-seal {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4285f4, #34a853);
+      padding: 7px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      box-shadow: 0 6px 16px -4px rgba(66,133,244,0.4);
+    }
+    .cert-seal::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 50%;
+      border: 2px solid #fbbc05;
+    }
+    .cert-seal-inner {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      z-index: 1;
+    }
+    .cert-seal-inner .checkmark {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-weight: 800;
+      font-size: 1.6rem;
+      color: #34a853;
+      line-height: 1;
+    }
+    .cert-seal-year {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.72rem;
+      color: #5f6368;
+      font-weight: 500;
+    }
+    .cert-refs {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px dashed #d0d3d8;
+      font-family: ui-monospace, "Consolas", monospace;
+      font-size: 0.75rem;
+      color: #5f6368;
+    }
+    @media (max-width: 700px) {
+      body { padding: 15px 8px; }
+      .certificate { padding: 30px 25px; }
+      .cert-header { flex-direction: column; gap: 14px; text-align: center; }
+      .cert-institution { text-align: center; }
+      .cert-title { font-size: 1.5rem; }
+      .cert-name { font-size: 2.2rem; }
+      .cert-footer { grid-template-columns: 1fr; gap: 24px; }
+      .cert-refs { flex-direction: column; gap: 6px; text-align: center; }
+      .google-badges { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .cert-wrapper { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cert-wrapper">
+    <div class="certificate">
+      <div class="cert-header">
+        <div class="google-logo">
+          <span style="color:#4285f4">G</span><span style="color:#ea4335">o</span><span style="color:#fbbc05">o</span><span style="color:#4285f4">g</span><span style="color:#34a853">l</span><span style="color:#ea4335">e</span>
+        </div>
+        <div class="cert-institution">
+          <strong>DIGITAL GARAGE</strong>
+          <span>Programme officiel de formation en marketing digital</span>
+        </div>
+      </div>
+
+      <div class="cert-body">
+        <span class="cert-eyebrow">Certificate of completion</span>
+        <h1 class="cert-title">Fondamentaux du marketing digital</h1>
+        <p class="cert-intro">Ce certificat est décerné à</p>
+        <div class="cert-name">Aïcha Traoré</div>
+        <p class="cert-body-text">
+          pour avoir suivi et complété avec succès l'ensemble des <strong>26 modules</strong> du programme <em>Fundamentals of Digital Marketing</em>, couvrant le référencement, la publicité en ligne, les réseaux sociaux et l'analyse des données.
+        </p>
+
+        <div class="google-badges">
+          <div class="google-badge">
+            <span class="gb-num">26</span>
+            <span class="gb-lbl">Modules validés</span>
+          </div>
+          <div class="google-badge">
+            <span class="gb-num">100%</span>
+            <span class="gb-lbl">Complétion</span>
+          </div>
+          <div class="google-badge">
+            <span class="gb-num">40 h</span>
+            <span class="gb-lbl">Formation</span>
+          </div>
+        </div>
+
+        <div class="cert-footer">
+          <div class="cert-sign">
+            <div class="cert-sign-scribble"></div>
+            <span class="cert-sign-line"></span>
+            <span class="cert-sign-name">Squared Online</span>
+            <span class="cert-sign-role">Partenaire de formation</span>
+          </div>
+          <div class="cert-seal">
+            <div class="cert-seal-inner">
+              <span class="checkmark">✓</span>
+              <span class="cert-seal-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-sign">
+            <div class="cert-sign-scribble" style="transform: rotate(2deg);"></div>
+            <span class="cert-sign-line"></span>
+            <span class="cert-sign-name">IAB Europe</span>
+            <span class="cert-sign-role">Organisme certifiant</span>
+          </div>
+        </div>
+
+        <div class="cert-refs">
+          <span>Certificate ID : GDG-FR-2024-88214</span>
+          <span>Vérifiable sur learndigital.withgoogle.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
